@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RUET Course Registration Form</title>
+</head>
+<body>
+<header align="center">
+    <h1>Rajshahi University of Engineering &amp; Technology (RUET)</h1>
+    <h2>Course Registration / Course Adjustment Form</h2>
+    <p>Office of the Controller of Examinations &amp; Academic Section</p>
+    <hr>
+</header>
+
+<main>
+<form action="#" method="post">
+
+    <fieldset>
+        <legend><b>1. Student Information</b></legend>
+        <table cellpadding="6">
+            <tr>
+                <td>Student Name:</td><td><input type="text" name="student_name" size="35" required></td>
+                <td>Roll No.:</td><td><input type="text" name="roll_no" size="20" required></td>
+            </tr>
+            <tr>
+                <td>Registration No.:</td><td><input type="text" name="reg_no" size="35" required></td>
+                <td>Session:</td><td><input type="text" name="session" placeholder="e.g., 2023-2024" size="20" required></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <label><input type="radio" name="gender" value="Male" required> Male</label> &nbsp;
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </td>
+                <td>Section:</td>
+                <td>
+                    <label><input type="radio" name="section" value="A" required> A</label>
+                    <label><input type="radio" name="section" value="B"> B</label>
+                    <label><input type="radio" name="section" value="C"> C</label>
+                    <label><input type="radio" name="section" value="Null"> Null</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Department:</td>
+                <td>
+                    <select name="department" required>
+                        <option value="">-- Select Department --</option>
+                        <option value="ETE">Electronics &amp; Telecommunication Engineering (ETE)</option>
+                        <option value="EEE">Electrical &amp; Electronic Engineering (EEE)</option>
+                        <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+                        <option value="ECE">Electrical &amp; Computer Engineering (ECE)</option>
+                        <option value="CE">Civil Engineering (CE)</option>
+                        <option value="ME">Mechanical Engineering (ME)</option>
+                        <option value="IPE">Industrial &amp; Production Engineering (IPE)</option>
+                        <option value="GCE">Glass &amp; Ceramic Engineering (GCE)</option>
+                        <option value="MTE">Mechatronics Engineering (MTE)</option>
+                        <option value="MSE">Materials Science &amp; Engineering (MSE)</option>
+                        <option value="CFPE">Chemical &amp; Food Process Engineering (CFPE)</option>
+                        <option value="BECM">Building Engineering &amp; Construction Management (BECM)</option>
+                        <option value="URP">Urban &amp; Regional Planning (URP)</option>
+                        <option value="ARCH">Architecture (Arch)</option>
+                    </select>
+                </td>
+                <td>Year &amp; Semester:</td>
+                <td>
+                    <select name="semester" required>
+                        <option value="">-- Select Semester --</option>
+                        <option value="1-1">1st Year Odd (1-1)</option><option value="1-2">1st Year Even (1-2)</option>
+                        <option value="2-1">2nd Year Odd (2-1)</option><option value="2-2">2nd Year Even (2-2)</option>
+                        <option value="3-1">3rd Year Odd (3-1)</option><option value="3-2">3rd Year Even (3-2)</option>
+                        <option value="4-1">4th Year Odd (4-1)</option><option value="4-2">4th Year Even (4-2)</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Mobile Number:</td><td><input type="tel" name="phone" placeholder="01XXXXXXXXX" size="35" required></td>
+                <td>Previously Earned Credits:</td><td><input type="number" name="earned_credits" step="0.25" min="0"></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>2. Registration Type</b></legend>
+        <label><input type="radio" name="reg_type" value="Regular" checked> Regular Semester Registration</label> &nbsp;&nbsp;
+        <label><input type="radio" name="reg_type" value="Regular + Backlog"> Regular + Backlog Registration</label> &nbsp;&nbsp;
+        <label><input type="radio" name="reg_type" value="Adjustment"> Course Adjustment (Add / Drop)</label>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>3. Courses to be Registered</b></legend>
+        <p><small>List all regular theory, sessional/lab, and backlog courses for this semester.</small></p>
+        <table border="1" cellspacing="0" cellpadding="6" width="100%">
+            <thead>
+                <tr><th>Sl. No.</th><th>Course No.</th><th>Course Title</th><th>Credit Hours</th><th>Course Status</th></tr>
+            </thead>
+            <tbody align="center">
+                <tr><td>1</td><td><input type="text" name="course_no_1" size="12" placeholder="e.g., ETE 3111"></td><td><input type="text" name="course_title_1" size="35"></td><td><input type="number" name="credit_1" step="0.25" min="0" max="6"></td><td><select name="status_1"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>2</td><td><input type="text" name="course_no_2" size="12"></td><td><input type="text" name="course_title_2" size="35"></td><td><input type="number" name="credit_2" step="0.25" min="0" max="6"></td><td><select name="status_2"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>3</td><td><input type="text" name="course_no_3" size="12"></td><td><input type="text" name="course_title_3" size="35"></td><td><input type="number" name="credit_3" step="0.25" min="0" max="6"></td><td><select name="status_3"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>4</td><td><input type="text" name="course_no_4" size="12"></td><td><input type="text" name="course_title_4" size="35"></td><td><input type="number" name="credit_4" step="0.25" min="0" max="6"></td><td><select name="status_4"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>5</td><td><input type="text" name="course_no_5" size="12"></td><td><input type="text" name="course_title_5" size="35"></td><td><input type="number" name="credit_5" step="0.25" min="0" max="6"></td><td><select name="status_5"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>6</td><td><input type="text" name="course_no_6" size="12"></td><td><input type="text" name="course_title_6" size="35"></td><td><input type="number" name="credit_6" step="0.25" min="0" max="6"></td><td><select name="status_6"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>7</td><td><input type="text" name="course_no_7" size="12"></td><td><input type="text" name="course_title_7" size="35"></td><td><input type="number" name="credit_7" step="0.25" min="0" max="6"></td><td><select name="status_7"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>8</td><td><input type="text" name="course_no_8" size="12"></td><td><input type="text" name="course_title_8" size="35"></td><td><input type="number" name="credit_8" step="0.25" min="0" max="6"></td><td><select name="status_8"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>9</td><td><input type="text" name="course_no_9" size="12"></td><td><input type="text" name="course_title_9" size="35"></td><td><input type="number" name="credit_9" step="0.25" min="0" max="6"></td><td><select name="status_9"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+                <tr><td>10</td><td><input type="text" name="course_no_10" size="12"></td><td><input type="text" name="course_title_10" size="35"></td><td><input type="number" name="credit_10" step="0.25" min="0" max="6"></td><td><select name="status_10"><option>Regular</option><option>Backlog</option><option>Drop</option></select></td></tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3" align="right"><b>Total Registered Credits:</b></td>
+                    <td align="center"><input type="number" name="total_credits" step="0.25" min="0" required></td>
+                    <td></td>
+                </tr>
+            </tfoot>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>4. Bank Payment Details</b></legend>
+        <table cellpadding="6">
+            <tr>
+                <td>Bank &amp; Branch:</td><td><input type="text" name="bank_name" value="Rupali Bank Limited (RUET Branch)" size="35" required></td>
+                <td>Scroll / Receipt No.:</td><td><input type="text" name="receipt_no" size="20" required></td>
+            </tr>
+            <tr>
+                <td>Amount Paid (BDT):</td><td><input type="number" name="amount" min="0" required></td>
+                <td>Payment Date:</td><td><input type="date" name="pay_date" required></td>
+            </tr>
+            <tr>
+                <td>Attach Bank Receipt:</td><td colspan="3"><input type="file" name="receipt_file" accept=".pdf,.jpg,.jpeg,.png"></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>5. Declaration &amp; Adviser Approval</b></legend>
+        <p><label><input type="checkbox" name="declaration" required> I hereby declare that the information provided above is true and matches my approved academic curriculum.</label></p>
+        <table cellpadding="6" width="100%">
+            <tr>
+                <td>Student Signature (Full Name):</td><td><input type="text" name="student_sign" size="30" required></td>
+                <td>Date:</td><td><input type="date" name="submit_date" required></td>
+            </tr>
+            <tr>
+                <td>Course Adviser Name:</td><td><input type="text" name="adviser_name" size="30"></td>
+                <td>Adviser Remarks:</td><td><textarea name="adviser_remarks" rows="2" cols="30"></textarea></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <div align="center">
+        <button type="submit">Submit Registration Form</button> &nbsp;
+        <button type="reset">Reset Form</button>
+    </div>
+
+</form>
+</main>
+
+<footer>
+    <hr>
+    <p align="center"><small>Rajshahi University of Engineering &amp; Technology (RUET), Rajshahi-6204, Bangladesh</small></p>
+</footer>
+</body>
+</html>

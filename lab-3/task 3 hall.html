@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RUET Hall Allotment Form</title>
+</head>
+<body>
+<table width="800" align="center" border="1" cellspacing="0" cellpadding="15">
+<tr><td>
+<form action="#" method="post" enctype="multipart/form-data" onreset="filterHalls('')">
+
+    <table width="100%" cellpadding="5">
+        <tr>
+            <td align="center">
+                <h1>Rajshahi University of Engineering &amp; Technology (RUET)</h1>
+                <h2><u>Residential Hall Allotment Application Form</u></h2>
+                <p>Office of the Provost Council, Rajshahi-6204, Bangladesh</p>
+            </td>
+            <td width="150" align="center">
+                <table border="1" cellspacing="0" cellpadding="8" width="140" height="160">
+                    <tr><td align="center">
+                        <label><b>Passport-Size<br>Photo</b><br><br><input type="file" name="student_photo" accept=".jpg,.jpeg,.png" required></label>
+                    </td></tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <hr>
+
+    <fieldset>
+        <legend><b>1. Student &amp; Academic Information</b></legend>
+        <table width="100%" cellpadding="5">
+            <tr>
+                <td><b>Student Full Name:</b></td><td><input type="text" name="student_name" size="25" required></td>
+                <td><b>Roll No.:</b></td><td><input type="text" name="roll_no" size="20" required></td>
+            </tr>
+            <tr>
+                <td><b>Registration No.:</b></td><td><input type="text" name="reg_no" size="25" required></td>
+                <td><b>Series / Session:</b></td><td><input type="text" name="session" placeholder="e.g., 2023-2024" size="20" required></td>
+            </tr>
+            <tr>
+                <td><b>Gender:</b></td>
+                <td>
+                    <label><input type="radio" name="gender" value="Male" onchange="filterHalls(this.value)" required>Male</label>
+                    <label><input type="radio" name="gender" value="Female" onchange="filterHalls(this.value)">Female</label>
+                </td>
+                <td><b>Section:</b></td>
+                <td>
+                    <label><input type="radio" name="section" value="A" required>A</label>
+                    <label><input type="radio" name="section" value="B">B</label>
+                    <label><input type="radio" name="section" value="C">C</label>
+                    <label><input type="radio" name="section" value="Null">Null</label>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Department:</b></td>
+                <td>
+                    <select name="department" required>
+                        <option value="">-- Select Department --</option>
+                        <option>Electronics &amp; Telecommunication Engineering (ETE)</option>
+                        <option>Electrical &amp; Electronic Engineering (EEE)</option>
+                        <option>Computer Science &amp; Engineering (CSE)</option>
+                        <option>Electrical &amp; Computer Engineering (ECE)</option>
+                        <option>Civil Engineering (CE)</option>
+                        <option>Mechanical Engineering (ME)</option>
+                        <option>Industrial &amp; Production Engineering (IPE)</option>
+                        <option>Glass &amp; Ceramic Engineering (GCE)</option>
+                        <option>Mechatronics Engineering (MTE)</option>
+                        <option>Materials Science &amp; Engineering (MSE)</option>
+                        <option>Chemical &amp; Food Process Engineering (CFPE)</option>
+                        <option>Building Engineering &amp; Construction Management (BECM)</option>
+                        <option>Urban &amp; Regional Planning (URP)</option>
+                        <option>Architecture (Arch)</option>
+                    </select>
+                </td>
+                <td><b>Year &amp; Semester:</b></td>
+                <td>
+                    <select name="semester" required>
+                        <option value="">-- Select Semester --</option>
+                        <option>1st Year Odd (1-1)</option><option>1st Year Even (1-2)</option>
+                        <option>2nd Year Odd (2-1)</option><option>2nd Year Even (2-2)</option>
+                        <option>3rd Year Odd (3-1)</option><option>3rd Year Even (3-2)</option>
+                        <option>4th Year Odd (4-1)</option><option>4th Year Even (4-2)</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Mobile Number:</b></td><td><input type="tel" name="phone" placeholder="01XXXXXXXXX" size="25" required></td>
+                <td><b>Current CGPA:</b></td><td><input type="number" name="cgpa" step="0.01" min="0" max="4.00"></td>
+            </tr>
+            <tr>
+                <td><b>Blood Group:</b></td>
+                <td colspan="3">
+                    <select name="blood_group">
+                        <option value="">-- Select --</option>
+                        <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+                        <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>2. Residency &amp; Address Details</b></legend>
+        <table width="100%" cellpadding="5">
+            <tr>
+                <td colspan="2"><b>Resident of Rajshahi City Corporation (RCC)?</b></td>
+                <td colspan="2">
+                    <label><input type="radio" name="rcc_resident" value="Yes" required>Yes</label> &nbsp;
+                    <label><input type="radio" name="rcc_resident" value="No">No</label>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Present Address:</b></td>
+                <td colspan="3"><textarea name="present_address" rows="2" cols="60" required></textarea></td>
+            </tr>
+            <tr>
+                <td><b>Permanent Village / Road:</b></td><td><input type="text" name="perm_village" size="25" required></td>
+                <td><b>Upazila / Thana:</b></td><td><input type="text" name="perm_upazila" size="20" required></td>
+            </tr>
+            <tr>
+                <td><b>District:</b></td><td><input type="text" name="perm_district" size="25" required></td>
+                <td><b>Post Code:</b></td><td><input type="text" name="perm_postcode" size="20"></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>3. Guardian &amp; Financial Information</b></legend>
+        <table width="100%" cellpadding="5">
+            <tr>
+                <td><b>Father's Name:</b></td><td><input type="text" name="father_name" size="25" required></td>
+                <td><b>Mother's Name:</b></td><td><input type="text" name="mother_name" size="25" required></td>
+            </tr>
+            <tr>
+                <td><b>Guardian's Occupation:</b></td><td><input type="text" name="guardian_occ" size="25" required></td>
+                <td><b>Monthly Income (BDT):</b></td><td><input type="number" name="family_income" min="0" required></td>
+            </tr>
+            <tr>
+                <td><b>Guardian's Mobile No.:</b></td><td><input type="tel" name="guardian_phone" placeholder="01XXXXXXXXX" size="25" required></td>
+                <td><b>Emergency Guardian:</b></td><td><input type="text" name="local_guardian" placeholder="Name &amp; Phone" size="25"></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>4. Hall Preference &amp; Allotment Type</b></legend>
+        <table width="100%" cellpadding="5">
+            <tr>
+                <td><b>Application Type:</b></td>
+                <td colspan="3">
+                    <label><input type="radio" name="app_type" value="New Allotment" checked>New Allotment</label> &nbsp;
+                    <label><input type="radio" name="app_type" value="Re-allotment">Re-allotment</label>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Preferred Hall (1st):</b></td>
+                <td>
+                    <select name="hall_pref_1" id="hall1" required>
+                        <option value="">-- Select Gender First --</option>
+                    </select>
+                </td>
+                <td><b>Preferred Hall (2nd):</b></td>
+                <td>
+                    <select name="hall_pref_2" id="hall2">
+                        <option value="">-- Select Gender First --</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Previous Hall &amp; Room:</b></td>
+                <td colspan="3"><input type="text" name="prev_hall" size="50" placeholder="Only if applying for Re-allotment"></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>5. Required Document Attachments</b></legend>
+        <table width="100%" cellpadding="5">
+            <tr><td width="40%"><b>Student ID Card Copy:</b></td><td><input type="file" name="doc_id" accept=".pdf,.jpg,.jpeg,.png" required></td></tr>
+            <tr><td><b>Latest Result / Transcript:</b></td><td><input type="file" name="doc_transcript" accept=".pdf,.jpg,.jpeg,.png"></td></tr>
+            <tr><td><b>NID / Birth Certificate:</b></td><td><input type="file" name="doc_nid" accept=".pdf,.jpg,.jpeg,.png" required></td></tr>
+            <tr><td><b>Hall Clearance (if any):</b></td><td><input type="file" name="doc_clearance" accept=".pdf,.jpg,.jpeg,.png"></td></tr>
+        </table>
+    </fieldset><br>
+
+    <fieldset>
+        <legend><b>6. Declaration</b></legend>
+        <p><label><input type="checkbox" name="declaration" required> I hereby declare that all information provided in this application is accurate, and I agree to abide by all rules and regulations of the RUET residential halls.</label></p>
+        <table width="100%" cellpadding="5">
+            <tr>
+                <td><b>Applicant Signature:</b></td><td><input type="text" name="applicant_sign" placeholder="Full Name" size="25" required></td>
+                <td><b>Date:</b></td><td><input type="date" name="apply_date" required></td>
+            </tr>
+        </table>
+    </fieldset><br>
+
+    <div align="center">
+        <button type="submit">Submit Application</button> &nbsp;
+        <button type="reset">Reset Form</button> &nbsp;
+        <button type="button" onclick="window.print()">Print in A4</button>
+    </div>
+    <hr>
+    <p align="center"><small>Rajshahi University of Engineering &amp; Technology (RUET) &mdash; Residential Hall Allotment Form</small></p>
+
+</form>
+</td></tr>
+</table>
+
+<script>
+const halls = {
+    Male: ["Male Hall-1", "Male Hall-2", "Shahid Lt. Selim Hall", "Shahid Abdul Hamid Hall", "Shahid Shahidul Islam Hall", "Shahid President Ziaur Rahman Hall", "Tin Shed Hall"],
+    Female: ["Ladies Hall"]
+};
+
+function filterHalls(gender) {
+    const list = halls[gender] || [];
+    ["hall1", "hall2"].forEach((id, i) => {
+        const sel = document.getElementById(id);
+        sel.innerHTML = `<option value="">${gender ? (i ? "-- Optional --" : "-- Select Hall --") : "-- Select Gender First --"}</option>` +
+            list.map(h => `<option>${h}</option>`).join("");
+    });
+}
+</script>
+</body>
+</html>
